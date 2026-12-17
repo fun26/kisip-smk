@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ru" class="dark scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>КИСиП × СМК — Кафедра информационных систем и программирования</title>
+    <meta
+      name="description"
+      content="Кафедра информационных систем и программирования СМК (Ставрополь): 09.02.07 Программирование, 09.02.13 Искусственный интеллект, 10.02.05 Информационная безопасность и IThub Stavropol."
+    />
+    <meta name="theme-color" content="#09090B" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="ru_RU" />
+    <meta property="og:title" content="КИСиП × СМК — Твой старт в IT в Ставрополе" />
+    <meta
+      property="og:description"
+      content="Интерактивное RPG-древо навыков, тест-матчмейкер IT-трека с генерацией бейджа, реальные проекты и лаборатории кафедры СМК."
+    />
+    <meta property="og:site_name" content="Кафедра ИСиП — СМК Ставрополь" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <meta property="og:image" content="https://fun26.github.io/kisip-smk/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+  
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Onest:wght@400;500;600;700&family=Unbounded:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <script>
+      (function () {
+        const saved = localStorage.getItem('kisip-theme');
+        if (saved === 'light') {
+          document.documentElement.classList.remove('dark');
+        } else {
+          document.documentElement.classList.add('dark');
+        }
+      })();
+    </script>
+  </head>
+  <body class="bg-canvas text-ink font-sans antialiased selection:bg-brand/30 selection:text-ink">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
